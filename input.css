@@ -1,0 +1,186 @@
+/* Reset & Gaya Dasar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+/* Judul Halaman Form */
+h2 {
+    font-size: 26px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    padding: 12px 30px;
+    border: 3px solid #000000;
+    background-color: #ffffff;
+    box-shadow: 6px 6px 0px #000000;
+}
+
+/* Kartu Utama Form */
+form {
+    width: 100%;
+    max-width: 580px;
+    background-color: #ffffff;
+    border: 3px solid #000000;
+    box-shadow: 8px 8px 0px #000000;
+    padding: 35px;
+}
+
+/* Tabel di dalam Form */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px 0;
+    vertical-align: middle;
+}
+
+/* Kolom Kiri (Label Teks) */
+td:first-child {
+    width: 36%;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Kolom Kanan (Kotak Input) */
+td:last-child {
+    width: 64%;
+}
+
+/* Baris Tombol (colspan="2") penuh & simetris di tengah */
+td[colspan="2"] {
+    width: 100%;
+    padding-top: 20px;
+}
+
+/* Gaya Kotak Input */
+input[type="text"],
+input[type="number"],
+input[type="password"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 16px;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #ffffff;
+    color: #000000;
+    border: 2.5px solid #000000;
+    outline: none;
+    transition: all 0.1s ease;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="password"]:focus,
+textarea:focus,
+select:focus {
+    background-color: #fff2f0;
+    box-shadow: 4px 4px 0px #000000;
+}
+
+/* Wadah Tombol Kembali & Simpan agar Sejajar di Tengah */
+.aksi-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+/* Gaya Tombol Kembali */
+.btn-kembali,
+body > a,
+td a button,
+td button[type="button"] {
+    flex: 1;
+    display: inline-block;
+    text-align: center;
+    padding: 14px 16px;
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 2.5px solid #000000;
+    box-shadow: 5px 5px 0px #000000;
+    cursor: pointer;
+    transition: all 0.1s ease;
+}
+
+td a {
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+body > a {
+    margin-bottom: 20px;
+    flex: none;
+}
+
+.btn-kembali:hover,
+body > a:hover,
+td a button:hover,
+td button[type="button"]:hover {
+    background-color: #000000;
+    color: #ffffff;
+    transform: translate(2px, 2px);
+    box-shadow: 3px 3px 0px #000000;
+}
+
+.btn-kembali:active,
+body > a:active,
+td a button:active,
+td button[type="button"]:active {
+    transform: translate(5px, 5px);
+    box-shadow: 0px 0px 0px #000000;
+}
+
+/* Gaya Tombol Simpan */
+input[type="submit"],
+button[type="submit"] {
+    flex: 1;
+    padding: 14px 16px;
+    background-color: #ff5e57;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 2.5px solid #000000;
+    box-shadow: 5px 5px 0px #000000;
+    cursor: pointer;
+    transition: all 0.1s ease;
+}
+
+input[type="submit"]:hover,
+button[type="submit"]:hover {
+    background-color: #ff3f34;
+    transform: translate(2px, 2px);
+    box-shadow: 3px 3px 0px #000000;
+}
+
+input[type="submit"]:active,
+button[type="submit"]:active {
+    transform: translate(5px, 5px);
+    box-shadow: 0px 0px 0px #000000;
+}

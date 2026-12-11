@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 3px solid #000000;
+    box-shadow: 8px 8px 0px #000000;
+}
+
+td {
+    border: 2.5px solid #000000;
+    padding: 35px;
+    vertical-align: middle;
+}
+
+tr:first-child td {
+    height: 90px;
+    background-color: #ffffff;
+    font-weight: bold;
+    font-size: 36px !important;
+    letter-spacing: 4px;
+    padding: 20px 35px;
+}
+
+tr:last-child td {
+    height: 60px;
+    background-color: #f4f4f4;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 15px 35px;
+}
+
+td:first-child {
+    width: 300px;
+}
+
+ul {
+    list-style: none;
+}
+
+td:first-child ul li {
+    margin-bottom: 18px;
+}
+
+td:first-child ul li:last-child {
+    margin-bottom: 0;
+}
+
+td:first-child ul li a {
+    display: block;
+    padding: 16px 20px;
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    text-transform: uppercase;
+    border: 2.5px solid #000000;
+    box-shadow: 5px 5px 0px #000000;
+    transition: all 0.1s ease;
+}
+
+td:first-child ul li:last-child a {
+    background-color: #ff5e57;
+    color: #ffffff;
+    margin-top: 30px;
+}
+
+td:first-child ul li a:hover {
+    background-color: #000000;
+    color: #ffffff;
+    transform: translate(2px, 2px);
+    box-shadow: 3px 3px 0px #000000;
+}
+
+td:first-child ul li:last-child a:hover {
+    background-color: #ff3f34;
+    color: #ffffff;
+}
+
+td:last-child ul li {
+    font-size: 20px;
+    line-height: 2.2;
+    margin-bottom: 18px;
+    padding-left: 28px;
+    position: relative;
+}
+
+td:last-child ul li::before {
+    content: ">";
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+    color: #ff5e57;
+}
